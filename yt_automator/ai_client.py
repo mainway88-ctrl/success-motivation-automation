@@ -239,9 +239,9 @@ class AIClient:
                     else 2 ** attempt
                 )
 
-                time.sleep(
-                    pause + random.uniform(0, 2)
-                )  # noqa: S311
+                       time.sleep(
+            pause + random.uniform(0, 2)  # noqa: S311
+        )
 
         raise AIError(
             f"All Gemini models failed. Last error: {last_error}"
